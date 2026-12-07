@@ -55,7 +55,7 @@ intelligencer-door/
 │   ├── AppIcon.ico               # Application icon
 │   └── PopUp.png                 # MSN-style notification popup image
 ├── CHANGELOG.md                  # Changelog following Keep a Changelog format
-├── Clear.bat                     # Removes Delphi build artifacts (*.dcu, *.obj, etc.)
+├── Clear.bat                     # Removes Delphi build artifacts (*.dcu, *.dsk, *.cfg, etc.)
 ├── CONTRIBUTING.md
 ├── LICENSE                       # GNU General Public License v3.0
 └── README.md
